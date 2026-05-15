@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Volery — An operating system for venture</title>
+<meta name="description" content="Volery is the intelligence layer for the institutional venture firm. Built in Hyderabad.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Inter+Tight:wght@300;400;500&family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.3.1",
+    "react/jsx-runtime": "https://esm.sh/react@18.3.1/jsx-runtime",
+    "react-dom": "https://esm.sh/react-dom@18.3.1",
+    "react-dom/client": "https://esm.sh/react-dom@18.3.1/client",
+    "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "@react-three/fiber": "https://esm.sh/@react-three/fiber@8.17.10?external=react,react-dom,three"
+  }
+}
+</script>
+
+<script src="https://unpkg.com/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://unpkg.com/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="mark">Volery</div>
+  <div class="bar"></div>
+  <div class="lbl">v4 · Hyderabad</div>
+</div>
+
+<!-- 3D WORLD -->
+<div id="world-root"></div>
+<div class="vignette"></div>
+<div class="grain"></div>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="brand">Volery<sup>iv</sup></div>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="#index">The Index</a></li>
+      <li><a href="#decisions">Decisions</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#operations">Operations</a></li>
+      <li><a href="#firm">The Firm</a></li>
+    </ul>
+  </nav>
+  <div class="nav-right">
+    <span class="dot"></span>
+    <span>Hyderabad</span>
+  </div>
+</header>
+
+<!-- RAIL -->
+<aside class="rail">
+  <div class="rail-row active" data-target="hero"><span>i</span><span class="tick"></span></div>
+  <div class="rail-row" data-target="index"><span>ii</span><span class="tick"></span></div>
+  <div class="rail-row" data-target="decisions"><span>iii</span><span class="tick"></span></div>
+  <div class="rail-row" data-target="portfolio"><span>iv</span><span class="tick"></span></div>
+  <div class="rail-row" data-target="operations"><span>v</span><span class="tick"></span></div>
+  <div class="rail-row" data-target="firm"><span>vi</span><span class="tick"></span></div>
+</aside>
+
+<main>
+
+  <!-- ============================== -->
+  <!-- I · HERO                       -->
+  <!-- ============================== -->
+  <section class="s s-hero" id="hero" data-screen-label="i Hero">
+    <div class="s-inner">
+      <div class="hero-stage">
+        <div class="hero-eyebrow">
+          <span class="rule"></span>
+          <span>An operating system for venture</span>
+          <span class="rule"></span>
+        </div>
+        <div class="hero-wordmark">Volery</div>
+        <div class="hero-tagline">The intelligence layer of the institutional firm.</div>
+      </div>
+
+      <div class="hero-foot">
+        <div class="col">
+          <span class="lead">Built in Hyderabad</span>
+          <span>Banjara Hills · 500034</span>
+        </div>
+        <div class="col" style="align-items:center;text-align:center;">
+          <span class="lead">Iteration</span>
+          <span>iv — 2026</span>
+        </div>
+        <div class="col" style="align-items:flex-end;text-align:right;">
+          <span class="lead">Continue</span>
+          <span class="scroll-cue">
+            <span>Descend</span>
+            <span class="line"></span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- II · THE INDEX                 -->
+  <!-- ============================== -->
+  <section class="s s-index" id="index" data-screen-label="ii The Index">
+    <div class="s-inner">
+      <div class="section-tag"><span class="label">ii · The Index</span></div>
+      <h2 class="heading">
+        Every signal, <em>indexed.</em>
+      </h2>
+      <p class="lede">Email, calendar, deal flow, founder updates, portfolio data rooms, public filings, correspondence. Volery indexes the firm's full surface area continuously, in the background — where the work already happens.</p>
+      <p class="lede">Nothing is uploaded. Nothing is manual. The intelligence layer sits beneath, watching what the firm already does, and remembers it.</p>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- III · DECISIONS                -->
+  <!-- ============================== -->
+  <section class="s s-decisions" id="decisions" data-screen-label="iii Decisions">
+    <div class="s-inner">
+      <div class="section-tag"><span class="label">iii · Decisions</span></div>
+      <h2 class="heading">
+        Conviction, <em>before it is asked for.</em>
+      </h2>
+      <p class="lede">Each inbound is read, each pattern compared with the firm's own outcomes, each memo prepared before the partner meeting begins. Volery does not replace the partner's judgement; it makes sure judgement is the only thing the partner has to bring to the room.</p>
+      <p class="lede">Models trained on the firm's own decisions — not someone else's. Each fund's logic, kept its own.</p>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- IV · PORTFOLIO                 -->
+  <!-- ============================== -->
+  <section class="s s-portfolio" id="portfolio" data-screen-label="iv Portfolio">
+    <div class="s-inner">
+      <div class="section-tag"><span class="label">iv · Portfolio</span></div>
+      <h2 class="heading">
+        The position, <em>in motion.</em>
+      </h2>
+      <p class="lede">A continuous read on every company the firm holds — burn, run-rate, hiring, founder sentiment, churn, NRR — reconciled from the rooms, the updates, and the calendar. Drift is surfaced before the next board meeting, not after.</p>
+      <p class="lede">No more quarterly snapshots stitched together from PDFs.</p>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- V · OPERATIONS                 -->
+  <!-- ============================== -->
+  <section class="s s-operations" id="operations" data-screen-label="v Operations">
+    <div class="s-inner">
+      <div class="section-tag"><span class="label">v · Operations</span></div>
+      <h2 class="heading">
+        Capital, <em>operated quietly.</em>
+      </h2>
+      <p class="lede">Capital calls. Quarterly letters. Tax packages. Side letter compliance. The work that consumes the back office runs continuously now — drafted, reconciled, dispatched.</p>
+      <p class="lede">The CFO oversees the operating system. They do not operate it.</p>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- VI · THE FIRM                  -->
+  <!-- ============================== -->
+  <section class="s s-firm" id="firm" data-screen-label="vi The Firm">
+    <div class="s-inner">
+      <div class="section-tag"><span class="label">vi · The Firm</span></div>
+      <h2 class="firm-statement">Built in Hyderabad. For institutional venture, everywhere.</h2>
+
+      <div class="firm-meta">
+        <div class="col">
+          <div class="k">Founder</div>
+          <div class="v">ABCDE</div>
+          <div class="sub">Builds the operating system.</div>
+        </div>
+        <div class="col">
+          <div class="k">Address</div>
+          <div class="v">Banjara Hills</div>
+          <div class="sub">Road No. 12, Hyderabad 500034.</div>
+        </div>
+        <div class="col">
+          <div class="k">Correspondence</div>
+          <div class="v contact">ABCDE@volery.co</div>
+          <div class="sub">Diligence on request.</div>
+        </div>
+      </div>
+
+      <div class="firm-bottom">
+        <span>Volery iv · MMXXVI</span>
+        <span>An operating system for venture</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script type="module" src="world.js"></script>
+<script src="scroll.js"></script>
+<script src="text.js"></script>
+
+</body>
+</html>
